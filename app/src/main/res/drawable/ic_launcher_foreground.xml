@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Browser window frame (outer) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18,24 Q18,18 24,18 L84,18 Q90,18 90,24 L90,84 Q90,90 84,90 L24,90 Q18,90 18,84 Z" />
+
+    <!-- Window interior (purple cutout) -->
+    <path
+        android:fillColor="#4A148C"
+        android:pathData="M22,34 L86,34 L86,86 L22,86 Z" />
+
+    <!-- Title bar dots -->
+    <path
+        android:fillColor="#CE93D8"
+        android:pathData="M28,26 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <path
+        android:fillColor="#CE93D8"
+        android:pathData="M38,26 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <path
+        android:fillColor="#CE93D8"
+        android:pathData="M48,26 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+
+    <!-- Lightning bolt (Figma Make symbol) -->
+    <path
+        android:fillColor="#E040FB"
+        android:pathData="M60,38 L44,62 L54,62 L48,84 L68,56 L57,56 Z" />
+
+</vector>

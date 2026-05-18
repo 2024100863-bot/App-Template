@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Allow all traffic including cleartext (http://, ws://) so that:
+    - Figma Make apps can fetch packages from esm.sh and unpkg CDNs (HTTPS)
+    - Any web interface that loads remote resources works without restriction
+    - Local dev servers (http://localhost, http://192.168.x.x) can be used during development
+    Not published to the Play Store — safe for a developer shell app.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
