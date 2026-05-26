@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "CampOS"
+rootProject.name = "App_Template"
 include(":app")
  

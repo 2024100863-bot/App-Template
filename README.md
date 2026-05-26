@@ -53,7 +53,7 @@ App-Template is a deceptively small Android project. Internally it is a single-A
 
 ### Naming quirk to be aware of
 
-The project name is `CampOS` in `settings.gradle.kts`, the Kotlin package is `com.example.makeshell`, and the launcher label is "Make Shell". All three are placeholders — see [§06](#06--make-it-yours-branding) to rename them.
+The project name is `App_Template` in `settings.gradle.kts`, the Kotlin package is `com.example.makeshell`, and the launcher label is "Make Shell". All three are placeholders — see [§06](#06--make-it-yours-branding) to rename them.
 
 ---
 
